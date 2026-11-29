@@ -714,3 +714,27 @@ Se abrió el ZIP completo V12-233 (344 entradas, `testzip()=None`) y se inspecci
 - **Pendiente aprobado, no implementado:** seis fotografías autorizadas y optimizadas, asignadas secuencialmente a nuevos workspaces y repetidas cíclicamente; asignación estable al reabrir/refrescar, sin botones ni subida de fotos. Mantener dimensiones actuales. No retrasar pruebas por decoración.
 - **V13 Clean Build:** solo después de aprobar V12. Inventariar dependencias HTML/CSS/JS/assets y almacenamiento, consolidar reglas y controladores, retirar archivos obsoletos comprobados; conservar datos y compatibilidad o migración probada. Una carpeta nueva por sí sola no elimina conflictos. Preservar V12 e historial GitHub como respaldo; no borrar historial ni desplegar sin autorización. Comparar V13 con V12 aprobada mediante regresión integral, incluyendo las demás categorías y páginas comunes. Un ZIP por lote coherente, carpeta raíz idéntica al nombre ZIP; indicar HTML exacto a abrir.
 - Trabajar autónomamente, evitar mensajes de progreso sin resultados y ZIP por ajustes aislados. Al cambiar de chat leer primero este documento y recuperar el ZIP vigente verificable. La meta de terminar hoy es una prioridad, no una certificación ni garantía. No se ha completado la auditoría ni la prueba integral de navegador; no se ha publicado producción.
+
+
+## 86. Continuidad prioritaria V12-503 — 28/11/2026
+Base local candidata: MCT-V12-503-TECHNICAL-AUDIT.zip; conservar V12-502 intacta como respaldo. Esta sección actualiza la referencia local de la sección 85, sin borrar historial ni autorizar despliegue.
+- V480–500: Private Records con 14 secciones, plantillas locales, campos personalizados, editor lateral aislado, selección por sección y campo, posición antes/después, ancho ajustable y redistribución automática ordenada. Vista previa en vivo antes de guardar; campos guardados reeditables y reubicables; eliminación específica de campos personalizados. Desplazar a la sección seleccionada. Herramienta activa amarilla hasta cambiarla o cerrarla, incluso después de guardar; pulsar de nuevo para cerrar, proteger cambios pendientes. Restore Previous Selection para selección masiva.
+- V501–502: PDF privado rellenable independiente, registros del workspace independientes o expediente combinado con selección opcional de Workspace Details, ambas tablas, revisión y estado de comunicación. Helvetica/Times/Courier, texto de campos 9–14 pt. Vista previa profesional con encabezados y tablas; exportación con columnas, ajuste de texto y encabezados repetidos al paginar. Datos privados exclusivamente offline; no introducir ni subir datos confidenciales a la web. Preparado no significa enviado.
+- V503: primera auditoría técnica local. 60 JS comprobados con Node, 122 CSS analizados con PostCSS, 12 HTML raíz sin IDs ni referencias de scripts/estilos duplicadas ni recursos relativos faltantes en las comprobaciones realizadas; 17/17 pruebas existentes aprobadas; PDF de prueba con 38 campos rellenables; integridad ZIP comprobada. Real Estate carga 120 referencias: deuda técnica de capas históricas. No se eliminaron estilos ni archivos históricos.
+- Correcciones locales en private-dossier.js: impedir doble apertura del diálogo; limitar fuente y tamaño PDF a valores admitidos; preservar columnas si una tarea contiene el separador; evitar salto inicial innecesario en secciones largas y garantizar página en exportación vacía. Prueba aislada del generador PDF con datos ficticios.
+- Limitación: Chromium del entorno rechazó navegación local y HTTP local. No se verificó interacción real ni diseño responsive. Los resultados sintácticos no equivalen a validación funcional completa.
+
+### Plan permanente de auditoría, limpieza y consolidación
+Revisar integralmente MyClosingTimeline.com antes de incorporar nuevas funciones. Corregir, simplificar y optimizar sin destruir nada de lo aprobado y funcional.
+- CSS: identificar duplicidades, cascadas contradictorias, prioridades, colores, tamaños y posicionamientos; consolidar gradualmente estilos compartidos.
+- JavaScript: detectar funciones y eventos duplicados, órdenes incompatibles, errores de ejecución y estados inconsistentes.
+- HTML: comprobar estructuras, identificadores, enlaces y dependencias.
+- Navegación: comprobar botones, ventanas, desplazamientos, estados activos y cierre reversible.
+- Almacenamiento: verificar persistencia y aislamiento de workspaces, plantillas y configuraciones.
+- PDF: comprobar campos rellenables, tipografía, columnas, paginación, descargas y privacidad; completar datos privados exclusivamente offline.
+- Compatibilidad: probar tamaños de pantalla y navegadores.
+- Documentación: mantener decisiones aprobadas sincronizadas con implementación. Consolidar las 120 referencias gradualmente con regresión, nunca eliminar indiscriminadamente.
+- Próxima sesión: abrir real-estate-and-closing.html en Chrome, probar Private Records, las tres descargas, lectores PDF, persistencia de campos, coincidencia de vista previa y paginación, ambas tablas y Communication Center; resolver contradicciones antes de nuevas funciones. Pendiente auditoría de cascada efectiva, eventos, flujos completos, almacenamiento y seguridad de despliegue. Agrupar correcciones en un ZIP por ciclo, carpeta de nombre idéntico. No publicar hasta validar.
+- Principio rector: producto elegante, sólido, fiable, seguro e intuitivo, digno de la confianza de sus usuarios.
+
+Esta actualización de GitHub es exclusivamente documental; no sincroniza el código del ZIP ni despliega producción.
