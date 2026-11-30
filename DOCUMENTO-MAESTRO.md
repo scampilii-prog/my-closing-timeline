@@ -738,3 +738,17 @@ Revisar integralmente MyClosingTimeline.com antes de incorporar nuevas funciones
 - Principio rector: producto elegante, sólido, fiable, seguro e intuitivo, digno de la confianza de sus usuarios.
 
 Esta actualización de GitHub es exclusivamente documental; no sincroniza el código del ZIP ni despliega producción.
+
+
+## 87. Principio rector permanente: cuatro categorías, una experiencia común · 30/11/2026
+**Decisión aprobada por el propietario:** identidad visual y funcional propia para Real Estate & Closing, Business & Projects, Services & Contractors y Personal & Home, con una arquitectura de interacción coherente. Un solo sistema que aprender, cuatro categorías que dominar.
+
+- Mantener en posiciones equivalentes la navegación de regreso, nombre del workspace/proyecto y fechas relevantes. Barra de contexto compacta y persistente debajo del header, sin saltos al cambiar de sección; adaptar a pantallas pequeñas sin ocultar controles.
+- Panel de control, progreso, Today, Tomorrow y Overdue en ubicaciones coherentes cuando correspondan; títulos de sección debajo de la navegación, proporcionados y legibles.
+- Tablas, bibliotecas, plantillas, notas, confirmaciones, Communication Center y Your Records & Tools con organización y comportamiento comunes; adaptar columnas, terminología, fechas y funciones a las necesidades reales de cada categoría, sin imponer fechas obligatorias a proyectos abiertos.
+- Back to top y Ask Timeline en posiciones comunes. Conservar reglas de color vigentes, accesibilidad, cursor de mano y protección de privacidad. Centralizar componentes compartidos sin duplicar CSS/JS ni romper funciones aprobadas.
+- Diferenciar cada categoría mediante identidad visual, contenido, tareas y herramientas especializadas, no mediante cambios arbitrarios de ubicación o funcionamiento.
+- Verificar mediante regresión y navegación entre categorías que el operador encuentre las mismas funciones en los mismos lugares. Aplicar esta regla a toda nueva implementación.
+
+### Continuidad local de Business & Projects
+Referencia comunicada: V12-535-PERSISTENT-PROJECT-NAVIGATION, abrir `business-projects.html`. V12-531: tablas compactas; V12-532: editor de notas propio, indicador verde y recuperación de nota confirmados por el propietario; V12-533: indicadores de salud y fechas visuales, Save Details junto a fechas; V12-534: biblioteca y estudio de plantillas; V12-535: barra persistente. Las últimas funciones requieren verificación de navegador; no se certifica su funcionamiento integral ni se presume sincronización de los ZIP con GitHub. Conservar Real Estate & Closing aprobado y los respaldos. Esta actualización es documental, sin despliegue ni modificación del código.
