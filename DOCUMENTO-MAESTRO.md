@@ -756,3 +756,11 @@ Referencia comunicada: V12-535-PERSISTENT-PROJECT-NAVIGATION, abrir `business-pr
 
 ## 88. Identidad de marca permanente · 03/12/2026
 **Lema oficial: Your Clients. Your Records. Your Privacy.** Ratificado por el propietario. Conservar literalmente en el sitio y en los encabezados de las vistas previas y tablas de correo de las cuatro categorías, junto al icono y logotipo originales de MyClosingTimeline.com y enlace al sitio. Cada categoría conservará el color de su encabezado. Aplicar a Table 1, Table 2 y Both Tables. Verificar compatibilidad del formato HTML con los clientes de correo; no afirmar que se ha enviado un mensaje por abrir un borrador. Decisión documental; implementación y pruebas pendientes, sin despliegue.
+
+
+## Identidad visual y registro permanente de decisiones — 2026-12-03
+
+- Icono oficial único: reutilizar el recurso gráfico original del calendario con check y esquinas redondeadas en las cuatro categorías, emails, tablas, PDF, registro, acceso y favicon. Mantener diseño, colores y proporciones; variar únicamente tamaño.
+- Lema oficial: **Your Clients. Your Records. Your Privacy.**
+- Registrar cada nueva idea aprobada y decisión en este documento maestro, distinguiendo propuestas, implementación y verificación.
+- Estado: criterio aprobado; implementación y pruebas pendientes.
