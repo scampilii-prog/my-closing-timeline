@@ -752,3 +752,7 @@ Esta actualización de GitHub es exclusivamente documental; no sincroniza el có
 
 ### Continuidad local de Business & Projects
 Referencia comunicada: V12-535-PERSISTENT-PROJECT-NAVIGATION, abrir `business-projects.html`. V12-531: tablas compactas; V12-532: editor de notas propio, indicador verde y recuperación de nota confirmados por el propietario; V12-533: indicadores de salud y fechas visuales, Save Details junto a fechas; V12-534: biblioteca y estudio de plantillas; V12-535: barra persistente. Las últimas funciones requieren verificación de navegador; no se certifica su funcionamiento integral ni se presume sincronización de los ZIP con GitHub. Conservar Real Estate & Closing aprobado y los respaldos. Esta actualización es documental, sin despliegue ni modificación del código.
+
+
+## 88. Identidad de marca permanente · 03/12/2026
+**Lema oficial: Your Clients. Your Records. Your Privacy.** Ratificado por el propietario. Conservar literalmente en el sitio y en los encabezados de las vistas previas y tablas de correo de las cuatro categorías, junto al icono y logotipo originales de MyClosingTimeline.com y enlace al sitio. Cada categoría conservará el color de su encabezado. Aplicar a Table 1, Table 2 y Both Tables. Verificar compatibilidad del formato HTML con los clientes de correo; no afirmar que se ha enviado un mensaje por abrir un borrador. Decisión documental; implementación y pruebas pendientes, sin despliegue.
